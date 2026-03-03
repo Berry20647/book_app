@@ -1,0 +1,47 @@
+name: book_haven
+description: Book Store - A beautiful book store application with MongoDB backend and JWT auth.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: any
+  equatable: any
+  get_it: any
+  dio: any
+  shared_preferences: any
+  google_fonts: any
+  cached_network_image: any
+  flutter_animate: any
+  sensors_plus: any
+  go_router: any
+  dartz: ^0.10.1
+  shimmer: any
+  path_provider: any
+  hive: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  bloc_test: any
+  mocktail: any
+  integration_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/app_icon.png"
